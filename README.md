@@ -1,23 +1,21 @@
 ## 👋 Hello there!
 
-I'm **Knivier**, known IRL as **Agniva**. You can check out my personal website at [knivier.com](https://knivier.com "Go to my Portfolio") to learn more about my projects and journey! 
-
-For my polished deployment purposed applications, visit [https://github.com/KnivInstitute/](https://github.com/KnivInstitute/)
+I'm **Knivier**, known IRL as **Agniva**. You can check out my personal website at [knivier.com](https://knivier.com "Go to my Portfolio") to learn more about my projects and journey.
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm a computer engineering student attending the University of Michigan (class of '30 GO BLUE!). I love specializing in incredibly deeper software like OS development software and even kernel development! That said, I also love to code more abstract applications, such as some websites, data analysis systems (from CSVs and images, take your pick) and lots more. 
+I'm a computer engineering student attending the University of Michigan (class of '30 GO BLUE). I love specializing in incredibly deeper software like OS development software and even kernel development! That said, I also love to code more abstract applications, such as some websites, data analysis systems (from CSVs and images, take your pick) and lots more. 
 
-My primary language I code in is Java, but I also have lots of experience in a diverse amount of languages (Rust, HTML/CSS, Python, and others). I firmly believe that coding languages are just tools in a box that can be used for projects; like each tool in a toolbox, each language has its own advantages/disadvantages, and it's up to the programmer to decide how they wish to structure their project. 
+My primary language I code in is Java, but I also have lots of experience in a diverse amount of languages (Rust, HTML/CSS, Python, and others).
 
 ---
 
 ### 🛠️ Current Goals
 
-- Achieving proficincy in more low-end languages, such as **C** and **Rust**
-- Exploring the multiverse that is Javascript
+- Achieving proficiency in more low-end languages, such as **C** and **Rust**
+- Exploring the multiverse that is JavaScript
 - Keeping my primary projects UTD
 
 ---
@@ -37,10 +35,9 @@ For a deeper dive into my work, head over to my [portfolio website](https://kniv
 
 ---
 
-
 **Some of my work is not available on GitHub due to the privacy of the work**. I have worked with labs at the University of Michigan and Van Andel Institute; therefore, I **cannot** release the code publically as there is research data with it. However, I am allowed to show how demos about these projects under demos one-on-one; contact me if you're interested!
 
-💬 You can reach out to me on Discord or Slack via username **Knivier**. You can also reach out to me in [contact methods listed on my website](https://knivier.com/#contact).
+🤖 My AI Usage Policy: For educational or privacy based cases (ex: university projects), I do not use AI in my work unless authorized otherwise. In authorized cases where privacy of my work is a priority, I locally run models and personally check all code. For personal projects, I typically use in-line edits and autocompletes, but I have AI write documentation and manage VCS. With that said, all AI based work is always quality checked before every commit. 
 
 ---
 
